@@ -27,11 +27,18 @@ _______________________________________________________
 _______________________________________________________
 # Methods
 ## onBackPressed() : void{}
-_Gerencia o menu lateral_
-//TODO - Verificar se esse DrawerLayout privado não é redundancia desnecessária**
-## onNavigationItemSelected(MenuItem item) : boolean{
+### //TODO - Verificar se esse DrawerLayout privado não é redundancia desnecessária
+Gerencia o menu lateral
 
+## onCreateOptionsMenu(Menu menu) : boolean {
+ Parâmetro utilizado para o método manipular o xml do tipo menu.
 }
+Gerencia o menu superior direito.
+
+## onNavigationItemSelected(MenuItem item) : boolean{
+ 
+}
+
 ## getChat() : void{}
 ## authVerify() : void{}
 
