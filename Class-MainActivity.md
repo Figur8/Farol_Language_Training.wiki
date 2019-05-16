@@ -31,9 +31,14 @@ _______________________________________________________
 Gerencia o menu lateral
 
 ## onCreateOptionsMenu(Menu menu) : boolean {
- Parâmetro utilizado para o método manipular o xml do tipo menu.
+ menu - Parâmetro utilizado para o método manipular o xml do tipo menu.
 }
 Gerencia o menu superior direito.
+
+## onOptionsItemSelected(MenuItem item) : boolean {
+ Item - Captura o id para manipular dentro das condicionais.
+}
+Gerencia o processo de logout e feedback.
 
 ## onNavigationItemSelected(MenuItem item) : boolean{
  
