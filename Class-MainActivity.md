@@ -1,0 +1,36 @@
+# Variables(Global)
+## Spinner spinner
+_Instancia o dropdown_
+
+## Toolbar toolbar
+
+## DrawerLayout drawer
+
+## NavigationView navigationView
+
+## ImageView talk
+
+## User user
+
+## FirebaseAuth auth
+_Instancia o firebase na classe_
+
+## ActionBarDrawerToggle toggle
+O ActionBarDrawerToggle configura o ícone do aplicativo localizado à esquerda da barra de ação ou da barra de ferramentas para abrir e fechar o Navigation Drawer.
+Para poder criar uma instância de ActionBarDrawerToggle, precisamos fornecer os seguintes parâmetros:
+1. Um contexto pai – por exemplo, pode ser a própria Activity, enquanto em um Fragment você chama getActivity();
+2. Uma instância do DrawerLayout para vincular à ActionBar da Activity;
+3. Uma instância da ToolBar para vincular o DrawerLayout a mesmo;
+4. As Strings para as operações de abertura e fechamento respectivamente(para acessibilidade)
+Obs. Não esquecer de adicionar as strings dentro do strings.xml
+_______________________________________________________
+_______________________________________________________
+# Methods
+## onBackPressed() : void{}
+## onNavigationItemSelected(MenuItem item) : boolean{
+
+}
+## getChat() : void{}
+## authVerify() : void{}
+
+_______________________________________________________
