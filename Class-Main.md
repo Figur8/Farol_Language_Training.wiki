@@ -1,5 +1,5 @@
 Variables
--Spinner spinner
+-Spinner spinner<br/>
 -Toolbar toolbar
 -DrawerLayout drawer
 -NavigationView navigationView
