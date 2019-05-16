@@ -27,6 +27,8 @@ _______________________________________________________
 _______________________________________________________
 # Methods
 ## onBackPressed() : void{}
+_Gerencia o menu lateral_
+//TODO - Verificar se esse DrawerLayout privado não é redundancia desnecessária**
 ## onNavigationItemSelected(MenuItem item) : boolean{
 
 }
